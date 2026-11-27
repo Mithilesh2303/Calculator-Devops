@@ -245,5 +245,4 @@ calculator-devops/
 - **Pipeline**: Fully automated via Jenkins Declarative Pipeline and GitHub Webhook triggers.
 - **Health Verification**: Continuous health check validation via Spring Boot Actuator (`/actuator/health`).
 
-hi
-changing extra
+hi changing
